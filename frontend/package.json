@@ -1,0 +1,15 @@
+{
+  "name": "crc-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-bloat, high-performance ES2023 frontend for Commercial Team ROI & Contribution Visibility (CRC)",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "start": "node dev-server.mjs",
+    "check": "node --check dev-server.mjs && node --check src/main.js && node --check src/utils/api.js && node --check src/utils/format.js && node --check src/components/charts.js && node --check src/components/modal.js && node --check src/views/dashboardView.js && node --check src/views/registerView.js && node --check src/views/employeeDetailView.js && node --check src/views/attributionView.js && node --check src/views/costVisibilityView.js && node --check src/views/interventionView.js && node --check src/views/exceptionView.js && node --check src/views/aiCaptureView.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
